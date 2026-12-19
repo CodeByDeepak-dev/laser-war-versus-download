@@ -3,8 +3,8 @@
 This **public** repository only hosts the app download page, safety notice, privacy policy, and compiled Android APK releases (**source code is kept private**).
 
 ## Download
-- Go to **[Releases](../../releases/latest)** to download `LaserWarVersus.apk` (Android 7.0+ / API 24+).
-- *Note: Upload the built `LaserWarVersus.apk` under GitHub Releases when ready.*
+- Go to **[Releases](https://github.com/CodeByDeepak-dev/laser-war-versus-download/releases)** to download `LaserWarVersus.apk` (Android 7.0+ / API 24+).
+- *Note: First compiled APK will be attached under GitHub Releases when built.*
 
 ## Requirements
 - Android 7.0 (API 24) or newer
