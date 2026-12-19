@@ -2,11 +2,11 @@
 
 This **public** repository only hosts the app download page, safety notice, privacy policy, and compiled Android APK releases (**source code is kept private**).
 
-## Download & Install APK (v1.1.0 — Full Live Back Camera AR)
-- **Direct APK Download:** **[Download LaserWarVersus.apk v1.1.0 (2.54 MB)](https://github.com/CodeByDeepak-dev/laser-war-versus-download/releases/download/v1.1.0/LaserWarVersus.apk)**
+## Download & Install APK (v1.1.1 — Full Live Back Camera AR)
+- **Direct APK Download:** **[Download LaserWarVersus.apk v1.1.1 (2.54 MB)](https://github.com/CodeByDeepak-dev/laser-war-versus-download/releases/download/v1.1.1/LaserWarVersus.apk)**
 - **Download Page (Web):** **[codebydeepak-dev.github.io/laser-war-versus-download](https://codebydeepak-dev.github.io/laser-war-versus-download/)**
-- **Release Notes:** **[v1.1.0](https://github.com/CodeByDeepak-dev/laser-war-versus-download/releases/tag/v1.1.0)**
-- **SHA-256:** `5F5FCE09A506F161CAE24709F563E58F2DF6DE4E6CFA1E1143A37B2724CA8FD6`
+- **Release Notes:** **[v1.1.1](https://github.com/CodeByDeepak-dev/laser-war-versus-download/releases/tag/v1.1.1)**
+- **SHA-256:** `FE7E5F6F58400CC46F250296F7228980566973D3D3EFA100DD1DD2FDDD29F17D`
 
 ### Install Steps (No Play Store)
 1. Download `LaserWarVersus.apk` on your Android phone.
