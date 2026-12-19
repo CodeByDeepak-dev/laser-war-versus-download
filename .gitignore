@@ -1,0 +1,22 @@
+# Strict public-repo safety net: NEVER commit private game source code here!
+*.cs
+*.fbx
+*.blend
+*.unity
+*.prefab
+*.asset
+*.meta
+*.pdf
+*.wav
+*.ps1
+Assets/
+Packages/
+ProjectSettings/
+Library/
+Temp/
+Logs/
+UserSettings/
+# Do not commit large binaries directly into git history; attach APKs in GitHub Releases instead!
+*.apk
+*.aab
+*.zip
